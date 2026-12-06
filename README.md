@@ -3,7 +3,6 @@
 [![CI](https://github.com/luismpenholato/EventDriven.OrderProcessing.RabbitMQ/actions/workflows/ci.yml/badge.svg?branch=main)](https://github.com/luismpenholato/EventDriven.OrderProcessing.RabbitMQ/actions/workflows/ci.yml)
 [![.NET](https://img.shields.io/badge/.NET-10.0-512BD4?logo=dotnet)](https://dotnet.microsoft.com/)
 [![License: MIT](https://img.shields.io/badge/License-MIT-green.svg)](LICENSE)
-[![GitHub Sponsors](https://img.shields.io/badge/Sponsor-luismpenholato-ea4aaa?logo=githubsponsors&logoColor=white)](https://github.com/sponsors/luismpenholato)
 
 Follow an order from creation through payment, inventory reservation and notification using asynchronous integration events.
 
@@ -390,4 +389,3 @@ docker compose down
 
 This project is licensed under the [MIT License](LICENSE).
 
-Optional support for open-source maintenance: [GitHub Sponsors](https://github.com/sponsors/luismpenholato).
